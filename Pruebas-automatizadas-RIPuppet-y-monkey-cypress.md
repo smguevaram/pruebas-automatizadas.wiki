@@ -1,4 +1,4 @@
 Pruebas automatizadas RIPuppet y monkey-cypress
 
-- Resultados
+- [Resultados](https://github.com/smguevaram/pruebas-automatizadas/wiki/Resultados)
 - Ventajas y desventajas
