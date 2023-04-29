@@ -8,4 +8,4 @@ Pruebas automatizadas RIPuppet y monkey-cypress
 Incidencias reportadas en pruebas exploratorias manuales semana 1
 
 - [Pareja 1](https://github.com/smguevaram/recetario/issues)
-- Pareja 2
+- [Pareja 2](https://github.com/DiegoFerBe/PruebasAutomatizadasIssues/issues)
