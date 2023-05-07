@@ -1,4 +1,4 @@
-## Pruebas automatizadas
+## Semana 5: Pruebas E2E
 
 1. [Pros y contras de Kraken](Pros-y-contras-de-Kraken)
 
