@@ -1,3 +1,7 @@
+## Semana 6: Pruebas E2E
+
+* [Pros y contras de ResembleJS](Pros-y-contras-de-ResembleJS)
+
 ## Semana 5: Pruebas E2E
 
 * [Pros y contras de Kraken](Pros-y-contras-de-Kraken)
