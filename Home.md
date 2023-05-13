@@ -2,7 +2,7 @@
 
 * [Pros y contras de ResembleJS](Pros-y-contras-de-ResembleJS)
 
-## Semana 5: Pruebas E2E
+## Semana 5: Pruebas de regresión visual
 
 * [Pros y contras de Kraken](Pros-y-contras-de-Kraken)
 * [Pros y contras de Cypress](Pros-y-contras-de-Cypress)
