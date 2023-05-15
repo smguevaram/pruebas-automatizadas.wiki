@@ -1,6 +1,7 @@
 ## Semana 6: Pruebas E2E
 
 * [Pros y contras de ResembleJS](Pros-y-contras-de-ResembleJS)
+* [Pros y contras de BackstopJS](Pros-y-contras-de-BackstopJS)
 
 ## Semana 5: Pruebas de regresión visual
 
