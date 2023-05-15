@@ -3,4 +3,4 @@
 * [Cypress](Pros-y-contras-de-Cypress)
 #### Pros y contras VRT
 * [ResembleJS](Pros-y-contras-de-ResembleJS)
-* [BackstopJS](Pros y contras de BackstopJS)
+* [BackstopJS](Pros-y-contras-de-BackstopJS)
