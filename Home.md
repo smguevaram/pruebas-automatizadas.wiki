@@ -1,6 +1,6 @@
 ## Semana 7: Generar escenerios
 
-* [Generar escenarios de prueba](generar-escenarios-prueba)
+* [Generar escenarios de prueba](Generar-escenarios-de-prueba)
 
 ## Semana 6: Pruebas E2E
 
