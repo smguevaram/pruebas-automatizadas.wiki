@@ -1,5 +1,5 @@
 #### Generar escenarios de prueba
-* [Generar escenarios de prueba](generar-escenarios-prueba)
+* [Generar escenarios de prueba](Generar-escenarios-de-prueba)
 
 #### Pros y contras pruebas E2E
 * [Kraken](Pros-y-contras-de-Kraken)
