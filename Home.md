@@ -1,3 +1,7 @@
+## Semana 7: Generar escenerios
+
+* [Generar escenarios de prueba](generar-escenarios-prueba)
+
 ## Semana 6: Pruebas E2E
 
 * [Pros y contras de ResembleJS](Pros-y-contras-de-ResembleJS)
