@@ -59,3 +59,13 @@ e2e: {
 ````
 
 Nota: Si es necesario ajustar url y puesto de la aplicación Ghost en esta misma configuración.
+
+los test pueden ser ejecutados en consola con el comando:
+```
+ npx cypress run --spec "cypress/semana7/post/dinamico/post.cy.js"
+```
+```
+ npx cypress run --spec "cypress/semana7/page/dinamico/page.cy.js"
+```
+
+para hacer esta ejecucion se debe encontrar ubicados en la carpeta ./Cypress del proyecto
