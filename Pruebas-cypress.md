@@ -68,4 +68,6 @@ los test pueden ser ejecutados en consola con el comando:
  npx cypress run --spec "cypress/semana7/page/dinamico/page.cy.js"
 ```
 
+o tambien se pueden ejecutar de forma visual con el comando `cypress open` 
+
 para hacer esta ejecucion se debe encontrar ubicados en la carpeta ./Cypress del proyecto
