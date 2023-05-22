@@ -1,7 +1,7 @@
 ## Semana 7: Generar escenerios
 
-* [Generar escenarios de prueba](Generar-escenarios-de-prueba)
-* Generación de datos (Pruebas-cypress)
+* [Generar escenarios de prueba kraken](Generar-escenarios-de-prueba)
+* [Generación de datos cypress](Pruebas-cypress)
 
 ## Semana 6: Pruebas E2E
 
