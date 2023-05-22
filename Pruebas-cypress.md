@@ -43,3 +43,19 @@ Nota: Si es necesario ajustar url y puesto de la aplicación Ghost en esta misma
 
 ### Pool dinámico
 
+
+Para la generación de datos dinamicos utilizamos una api de Mokaroo. Para ejecutar estos test es necesario modificar la configuración de cypress ubicada en el archivo `cypress.config.js` con la siguiente estructura:
+
+````
+e2e: {
+    setupNodeEvents,
+    specPattern: "cypress/semana7/*/*/*.cy.js",
+    baseUrl: "http://localhost:3002/",
+    chromeWebSecurity: false,
+    env: {
+      allureReuseAfterSpec: true,
+    },
+  }
+````
+
+Nota: Si es necesario ajustar url y puesto de la aplicación Ghost en esta misma configuración.
