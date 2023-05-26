@@ -3,12 +3,12 @@
 * [Generar escenarios de prueba kraken](Generar-escenarios-de-prueba)
 * [Generación de datos cypress](Pruebas-cypress)
 
-## Semana 6: Pruebas E2E
+## Semana 6: Pruebas de regresión visual
 
 * [Pros y contras de ResembleJS](Pros-y-contras-de-ResembleJS)
 * [Pros y contras de BackstopJS](Pros-y-contras-de-BackstopJS)
 
-## Semana 5: Pruebas de regresión visual
+## Semana 5: Pruebas E2E
 
 * [Pros y contras de Kraken](Pros-y-contras-de-Kraken)
 * [Pros y contras de Cypress](Pros-y-contras-de-Cypress)
