@@ -1,5 +1,9 @@
 ## Semana 7: Generar escenerios
 
+* [Entrega](Entrega)
+
+## Semana 7: Generar escenerios
+
 * [Generar escenarios de prueba kraken](Generar-escenarios-de-prueba)
 * [Generación de datos cypress](Pruebas-cypress)
 
