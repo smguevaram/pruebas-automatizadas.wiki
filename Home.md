@@ -2,9 +2,6 @@
 
 * [Entrega-S8](Entrega-S8)
 
-## Semana 7: Generar escenerios
-
-* [Entrega](Entrega)
 
 ## Semana 7: Generar escenerios
 
