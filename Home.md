@@ -1,6 +1,6 @@
 ## Semana 8: Entrega final
 
-* [Entrega S8](Entrega S8)
+* [Entrega-S8](Entrega-S8)
 
 ## Semana 7: Generar escenerios
 
